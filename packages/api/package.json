@@ -1,0 +1,20 @@
+{
+  "name": "@ltvquiz/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@ltvquiz/shared": "*",
+    "fastify": "^4.26.1",
+    "kysely": "^0.27.2",
+    "livekit-server-sdk": "^2.20.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
