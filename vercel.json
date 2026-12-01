@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build --workspace=@ltvquiz/web",
+  "buildCommand": "npm run build --workspace=@ltvquiz/shared && npm run build --workspace=@ltvquiz/web",
   "outputDirectory": "packages/web/dist",
   "rewrites": [
     {
