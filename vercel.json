@@ -4,8 +4,12 @@
   "outputDirectory": "packages/web/dist",
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "/api/$1"
+      "source": "/api/meet/:endpoint*",
+      "destination": "/api/meet?endpoint=:endpoint*"
+    },
+    {
+      "source": "/api/ai-exam/:endpoint*",
+      "destination": "/api/ai-exam?endpoint=:endpoint*"
     },
     {
       "source": "/(.*)",
